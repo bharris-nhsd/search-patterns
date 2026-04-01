@@ -1,0 +1,95 @@
+<!-- Use this page as the index for your project -->
+
+<!-- ADDING CUSTOM CSS - Add your custom CSS or Sass in /app/assets/sass/main.scss -->
+
+<!-- Extends the layout from /app/views/layout.html -->
+{% extends 'layout_header_search.html' %}
+<!--
+  In /app/views/layout.html you can:
+    - change the header and footer
+    - add custom CSS and JavaScript
+-->
+
+<!--
+  Use this to set the page name which will appear at the
+  start of the <title> tag, followed by the service name.
+  This is often not needed on the homepage, where only the
+  service name is needed. You can also reuse this variable
+  within the <h1>, where they are the same.
+-->
+{% set pageName = "" %}
+
+<!-- For adding a breadcrumb or back link -->
+<!-- Code examples can be found at https://service-manual.nhs.uk/design-system/components/breadcrumbs and https://service-manual.nhs.uk/design-system/components/back-link -->
+{% block beforeContent %}
+
+<nav class="nhsuk-breadcrumb" aria-label="Breadcrumb">
+  <ol class="nhsuk-breadcrumb__list">
+    <li class="nhsuk-breadcrumb__list-item">
+      <a class="nhsuk-breadcrumb__link" href="/">Home</a>
+    </li>
+  </ol>
+  <a class="nhsuk-back-link" href="#">
+    <span class="nhsuk-u-visually-hidden">Back to</span> Home
+  </a>
+
+</nav>
+
+{% endblock %}
+
+<!-- For adding page content -->
+<!-- Page layout code can be found at https://service-manual.nhs.uk/design-system/styles/layout -->
+{% block content %}
+  <div class="nhsuk-grid-row">
+
+    <div class="nhsuk-grid-column-two-thirds">
+
+
+    <form class="app-search" action="/search/" method="get" novalidate="">
+<fieldset class="nhsuk-fieldset app-component-reading-width">
+  <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--xl nhsuk-u-margin-bottom-7">
+    <div class="nhsuk-u-reading-width">
+    <h1 class="nhsuk-fieldset__heading">
+    No results for manchester    </h1>
+    </div>
+  </legend>
+          <div class="nhsuk-form-group">
+  <label class="nhsuk-label nhsuk-u-visually-hidden" for="search-results-field">
+    Search the NHS website
+  </label>
+  <div class="nhsuk-input-wrapper">
+    <input class="nhsuk-input app-search__input nhsuk-u-width-full" id="search-results-field" name="q" type="text" value="manchester" autocomplete="off" placeholder="Search">
+    <button class="nhsuk-button app-search__submit nhsuk-button--small" data-module="nhsuk-button" type="submit" data-nhsuk-button-init="">
+      <svg class="nhsuk-icon nhsuk-icon--search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" focusable="false" role="img" aria-label="Submit">
+        <title>Submit</title>
+        <path d="m20.7 19.3-4.1-4.1a7 7 0 1 0-1.4 1.4l4 4.1a1 1 0 0 0 1.5 0c.4-.4.4-1 0-1.4ZM6 11a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z"></path>
+      </svg>
+    </button>
+  </div>
+</div>
+
+
+</fieldset>
+      </form>
+    
+    
+
+
+      <!-- Add your content here -->
+      <!-- Styles and components can be found at https://service-manual.nhs.uk/design-system -->
+     
+      <p class="nhsuk-body result-count">0 results for "manchester"</p>
+
+
+    <p>You could try:</p>
+
+    <ul class="nhsuk-list nhsuk-list--bullet">
+        <li>check your spelling or search again</li>
+        <li>use fewer keywords</li>
+        <li>search for something less specific</li>
+    </ul>
+      
+
+    </div>
+  </div>
+{% endblock %}

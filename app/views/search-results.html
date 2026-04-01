@@ -1,0 +1,205 @@
+<!-- Use this page as the index for your project -->
+
+<!-- ADDING CUSTOM CSS - Add your custom CSS or Sass in /app/assets/sass/main.scss -->
+
+<!-- Extends the layout from /app/views/layout.html -->
+{% extends 'layout_header_search.html' %}
+<!--
+  In /app/views/layout.html you can:
+    - change the header and footer
+    - add custom CSS and JavaScript
+-->
+
+<!--
+  Use this to set the page name which will appear at the
+  start of the <title> tag, followed by the service name.
+  This is often not needed on the homepage, where only the
+  service name is needed. You can also reuse this variable
+  within the <h1>, where they are the same.
+-->
+{% set pageName = "Search results for" %}
+
+<!-- For adding a breadcrumb or back link -->
+<!-- Code examples can be found at https://service-manual.nhs.uk/design-system/components/breadcrumbs and https://service-manual.nhs.uk/design-system/components/back-link -->
+{% block beforeContent %}
+
+<nav class="nhsuk-breadcrumb" aria-label="Breadcrumb">
+  <ol class="nhsuk-breadcrumb__list">
+    <li class="nhsuk-breadcrumb__list-item">
+      <a class="nhsuk-breadcrumb__link" href="/">Home</a>
+    </li>
+  </ol>
+  <a class="nhsuk-back-link" href="#">
+    <span class="nhsuk-u-visually-hidden">Back to</span> Home
+  </a>
+
+</nav>
+
+{% endblock %}
+
+<!-- For adding page content -->
+<!-- Page layout code can be found at https://service-manual.nhs.uk/design-system/styles/layout -->
+{% block content %}
+  <div class="nhsuk-grid-row">
+
+    <div class="nhsuk-grid-column-two-thirds">
+
+
+    <form class="app-search" action="/search/" method="get" novalidate="">
+<fieldset class="nhsuk-fieldset app-component-reading-width">
+  <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--xl nhsuk-u-margin-bottom-7">
+    <div class="nhsuk-u-reading-width">
+    <h1 class="nhsuk-fieldset__heading">
+      Search results for blood test
+    </h1>
+    </div>
+  </legend>
+          <div class="nhsuk-form-group">
+  <label class="nhsuk-label nhsuk-u-visually-hidden" for="search-results-field">
+    Search the NHS website
+  </label>
+  <div class="nhsuk-input-wrapper">
+    <input class="nhsuk-input app-search__input nhsuk-u-width-full" id="search-results-field" name="q" type="text" value="blood test" autocomplete="off" placeholder="Search">
+    <button class="nhsuk-button app-search__submit nhsuk-button--small" data-module="nhsuk-button" type="submit" data-nhsuk-button-init="">
+      <svg class="nhsuk-icon nhsuk-icon--search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" focusable="false" role="img" aria-label="Submit">
+        <title>Submit</title>
+        <path d="m20.7 19.3-4.1-4.1a7 7 0 1 0-1.4 1.4l4 4.1a1 1 0 0 0 1.5 0c.4-.4.4-1 0-1.4ZM6 11a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z"></path>
+      </svg>
+    </button>
+  </div>
+</div>
+
+
+</fieldset>
+      </form>
+    
+    
+
+
+      <!-- Add your content here -->
+      <!-- Styles and components can be found at https://service-manual.nhs.uk/design-system -->
+
+
+      <p class="nhsuk-body result-count">101 results for "blood test" (page 1 of 11)</p>
+
+<ul class="nhsuk-list nhsuk-list--border">
+             <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="35.18767" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Ftests-and-treatments%2Fblood-tests%2F&amp;pos=1&amp;hash=WtPw2250YJQLSu4gCNc9m5xTdsrrRgF3FGaCuDq29aQ%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=0b5e703b-e3a9-4921-aa1e-67fc8f2ad407&amp;pageIndex=0">
+                                Blood tests
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about <strong>blood</strong> tests, including why they’re done, how to prepare, what happens at the test, and when you’ll get your results.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="32.850086" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Fsymptoms%2Fblood-in-urine%2F&amp;pos=2&amp;hash=LJPT%2FiPY1xI%2BQ4TgR0JlpcD3%2FEmKjGPxgIxuJhLX6WU%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=107aa244-20b2-4f5a-8105-c32bc9770896&amp;pageIndex=0">
+                                Blood in urine
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about <strong>blood</strong> in urine (pee).
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="32.569656" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Ftests-and-treatments%2Fblood-transfusion%2F&amp;pos=3&amp;hash=ZJmzFnB0PwUeWm6vZpDPsd5pboCpSrmkrLhhogYbZ9E%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=6c514ab2-334c-4f08-84a0-f3e6927b74f0&amp;pageIndex=0">
+                                Blood transfusion
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about <strong>blood</strong> transfusions, what they are, why they are done and what happens during the procedure.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="31.910435" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Fsymptoms%2Fvomiting-blood%2F&amp;pos=4&amp;hash=LJ5tkfXG5qpDELyoLRTrv8w%2BE09AJsU4CQdIvKq7QXI%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=06c665d8-d9cb-420a-9813-487fe9ba8ae4&amp;pageIndex=0">
+                                Vomiting blood
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out what can cause vomiting <strong>blood</strong> and when it might be a medical emergency.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="31.836016" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Fconditions%2Fhigh-blood-sugar-hyperglycaemia%2F&amp;pos=5&amp;hash=T%2FwbdZIM8GdxLlUkcBARsyyHBrN%2FeboNlENcDLYj9N0%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=1a3b7af2-43d7-4158-a0ea-00bf1b8ce9c0&amp;pageIndex=0">
+                                High blood sugar (hyperglycaemia)
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about high <strong>blood</strong> sugar (hyperglycaemia), including what the symptoms are, what a high <strong>blood</strong> sugar level is and how to control your <strong>blood</strong> sugar.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="31.470806" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Ftests-and-treatments%2Fblood-pressure-test%2F&amp;pos=6&amp;hash=WMd27G0h1d%2Bj5OQhgf%2Bk0N6TK3xYP45Aua%2BrhLlxQS8%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=efb8d719-0df2-4d71-bbfb-96b66c3bcd9c&amp;pageIndex=0">
+                                Blood pressure test
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out why a <strong>blood</strong> pressure test is important, how it's done and what your <strong>blood</strong> pressure reading might mean.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="31.465025" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Fconditions%2Flow-blood-sugar-hypoglycaemia%2F&amp;pos=7&amp;hash=vTzWOi3yj%2BW%2FB1QlRpqH4XhnAYZo2YTNHknE1GPdPyQ%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=8387f32b-729e-4c7e-9f0c-2ef3f44423c6&amp;pageIndex=0">
+                                Low blood sugar (hypoglycaemia)
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about low <strong>blood</strong> sugar (hypoglycaemia), including what the symptoms are, the causes, how to treat it and how to prevent it.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="29.98557" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Fconditions%2Flow-blood-pressure-hypotension%2F&amp;pos=8&amp;hash=xi4nkJsKrq6q4qS5soLlX84Du5R68FquxVxmiEfrVOw%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=f61e9f0b-8dd6-44f2-b458-993d6892c3a9&amp;pageIndex=0">
+                                Low blood pressure (hypotension)
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about low <strong>blood</strong> pressure (hypotension), including what the symptoms are, when to get your <strong>blood</strong> pressure checked and treatments for low <strong>blood</strong> pressure.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="29.506313" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Ftests-and-treatments%2Fblood-groups%2F&amp;pos=9&amp;hash=EPP7Olw9Tr0HHf%2Fl8iHMvH%2BmFjh7mtpkpDWUIcEf34Y%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=f093ba29-3581-42f7-823a-b2b7d0722441&amp;pageIndex=0">
+                                Blood groups
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about <strong>blood</strong> groups.
+                            </p>
+                        </li>
+                        <li>
+                            <h2 class='nhsuk-heading-s'><a class="app-search-results-item" data-score="29.015896" data-reranker-score="" data-reranker-boosted-score="" href="/search/click?url=%2Fconditions%2Fhigh-blood-pressure%2F&amp;pos=10&amp;hash=VApwe1WzoJMPB%2FXAYn18Yh2w1KT7RhLcQDtR6h3MpQQ%3D&amp;id=95b433a3-a436-4cb7-b898-ac3b26dce7fb&amp;searchText=blood&amp;documentId=f986c909-b3b7-450f-addb-4f122658d792&amp;pageIndex=0">
+                                High blood pressure
+                            </a></h2>
+                            <p class="nhsuk-body-s nhsuk-u-margin-top-2">
+                                Find out about high <strong>blood</strong> pressure, including how to find out if you have it, what causes it and what you can do to lower it.
+                            </p>
+                        </li>
+                </ul>
+
+                <nav class="nhsuk-pagination nhsuk-pagination--numbered" role="navigation" aria-label="Pagination">
+  
+  <ul class="nhsuk-pagination__list">
+   <li class="nhsuk-pagination__item nhsuk-pagination__item--current">
+      <a class="nhsuk-pagination__link" href="#" aria-label="Page 1" aria-current="page">
+        1
+      </a>
+    </li>
+    <li class="nhsuk-pagination__item">
+      <a class="nhsuk-pagination__link" href="#" aria-label="Page 2">
+        2
+      </a>
+    </li>
+     <li class="nhsuk-pagination__item nhsuk-pagination__item--ellipsis">
+      &ctdot;
+    </li>
+    <li class="nhsuk-pagination__item">
+      <a class="nhsuk-pagination__link" href="#" aria-label="Page 11">
+        11
+      </a>
+    </li>
+  
+  </ul>
+  <a href="#" class="nhsuk-pagination__next" rel="next">
+    <span class="nhsuk-pagination__title">
+      Next<span class="nhsuk-u-visually-hidden"> page</span>
+    </span>
+    <svg class="nhsuk-icon nhsuk-icon--arrow-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" focusable="false" aria-hidden="true">
+      <path d="m14.7 6.3 5 5c.2.2.3.4.3.7 0 .3-.1.5-.3.7l-5 5a1 1 0 0 1-1.4-1.4l3.3-3.3H5a1 1 0 0 1 0-2h11.6l-3.3-3.3a1 1 0 1 1 1.4-1.4Z" />
+    </svg>
+  </a>
+</nav>
+
+      
+
+    </div>
+  </div>
+{% endblock %}

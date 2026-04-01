@@ -1,4 +1,75 @@
 // Import NHS.UK frontend library
 @import "nhsuk-frontend/dist/nhsuk";
 
-// Add your custom CSS/Sass styles below.
+
+
+.nhsuk-list--border li {
+    padding: 1rem 0 1rem;
+}
+
+
+.nhsuk-button:after, .nhsuk-button:before {
+    border-radius: .25rem;
+    bottom: -2px;
+    content: "";
+    display: block;
+    left: -2px;
+    position: absolute;
+    right: -2px;
+    top: -2px;
+}
+
+
+@media (min-width: 20em) {
+    .nhsuk-input-wrapper {
+        align-items: flex-start;
+        flex-direction: row;
+    }
+}
+
+.app-search__input {
+    min-height: 3.25rem;
+    padding-left: .5rem;
+    padding-right: .5rem;
+}
+
+@media (min-width: 40.0625em) {
+    .nhsuk-input {
+        font-size: 1.1875rem;
+        line-height: 1.4736842105;
+    }
+}
+
+@media (min-width: 20em) {
+    .nhsuk-input-wrapper .nhsuk-input, .nhsuk-input-wrapper .nhsuk-select, .nhsuk-input-wrapper .nhsuk-button {
+        margin-top: 0;
+        margin-left: -2px;
+    }
+}
+
+@media (min-width: 20em) {
+    .app-search__submit, .app-search__submit:after, .app-search__submit:before {
+        border-radius: 0 4px 4px 0;
+        height: 48px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        min-height: 3rem;
+        padding: 0 6px;
+}
+    }
+
+@media (min-width: 40.0625em) {
+    .app-search__submit .nhsuk-icon--search {
+        height: 2.375rem;
+        width: 2.375rem;
+    }
+}
+
+
+.result-count {
+    padding-bottom: 24px;
+    border-bottom: 1px solid #d8dde0;
+
+}
+

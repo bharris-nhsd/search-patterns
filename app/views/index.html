@@ -37,26 +37,51 @@
         {{ serviceName }}
       </h1>
 
-      <p>Set the service name for your prototype by editing <strong>/app/config.js</strong>.</p>
-
-      <p>
-        This is the index page for your prototype. You can find it at <strong>/app/views/index.html</strong>.
-      </p>
-
-      <hr>
+        <hr>
 
       <h2 class="nhsuk-heading-l">
-        Get started
+        Search results
       </h2>
 
-      <ul class="nhsuk-list nhsuk-list--bullet">
-        <li>
-          <a href="https://prototype-kit.service-manual.nhs.uk/how-tos">NHS prototype kit guides</a> – including a tutorial
-        </li>
-        <li>
-          <a href="https://service-manual.nhs.uk/design-system">NHS digital service manual</a> – for code snippets and guidance on using NHS styles, components and patterns
-        </li>
-      </ul>
+      <p></p> 
+
+      <p><a href="/search-results">Search results page example</a> and changes from recent research in nhsuk search team.</p>
+
+
+      <h3>Wrap result links in H2 tag</h3>
+<p>
+Wrap the linked titles in search results with an H2 tag (nhsuk-heading-s). This enables screen‑reader users to navigate the page using either link navigation (Tab) or heading navigation (H).</p>
+
+<p>Because users can navigate by heading in Google, we assume this is an expected behaviour, and it was also observed in our own testing. Adding the H2 tag also aligns search‑result structure with other linked headings in the design system, such as those used on cards.
+      </p>
+
+            <h3>Include the number of pages within the number of results</h3>
+<p>
+We observed some users of screen readers who did not proceed past the end of the results list, as they assumed the list end indicated the end of the content. They expressed that they would find it clearer if the page number was indicated earlier on.</p>
+
+
+
+      
+        <hr>
+
+
+         <h2 class="nhsuk-heading-l">
+        No results
+      </h2>
+
+      <p></p> 
+
+      <p><a href="/no-results">No results page example</a> and changes from recent research in nhsuk search team.</p>
+
+
+      <h3>Include a result count of 0</h3>
+<p>
+Some screen readers users skipped the H1 of the page and navigated straight to the search landmark after completing a search.</p>
+
+<p>By skipping the H1 they had missed information about there being no results. They would then arrow down from the search input expecting to find results, which would cause confusion.
+
+By including a 0 number of reults returned, we can make this clear to users who skip the page heading.</p>
+
 
     </div>
   </div>
